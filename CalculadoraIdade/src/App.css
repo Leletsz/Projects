@@ -1,0 +1,21 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.container-input{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: rgb(92, 95, 97);
+  padding: 1.5rem 1rem;
+  border-radius: 5px;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+}
+.input{
+  padding: 10px 3px;
+}

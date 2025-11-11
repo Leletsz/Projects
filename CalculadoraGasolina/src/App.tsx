@@ -12,6 +12,7 @@ function App() {
   const [gasolinaInput, setGasolinaInput] = useState(0)
   const [alcoolInput, setAlcoolInput] = useState(0)
   const [info, setInfo] = useState<InfoProps>()
+  
   function calcular(ev:FormEvent){
     ev.preventDefault();
     let calc = (alcoolInput / gasolinaInput);
